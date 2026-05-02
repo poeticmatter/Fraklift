@@ -1,0 +1,1 @@
+namespace ForkliftGame { class RunTest {} }
